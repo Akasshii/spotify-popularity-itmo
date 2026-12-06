@@ -1,4 +1,3 @@
-# Служебные скрипты сборки (не для сдачи и не в GitHub)
 _pipeline.py
 _docx_style.py
 _export_docx_pptx.py
@@ -6,7 +5,6 @@ _build_stage_notebooks.py
 этап1/_build_notebook.py
 этап1/_build_report_docx.py
 
-# Кэш и окружение
 __pycache__/
 *.py[cod]
 .mplconfig/
